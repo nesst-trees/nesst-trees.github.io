@@ -424,7 +424,7 @@ function draw() {
     else if (!offSeason) h += '<div class="note">Overdueness is measured against how often each tree needs ' +
       'water; younger trees turn red sooner.</div>';
     h += '<div class="note">' + (info.rainError ? 'Rain data unavailable right now.' :
-      'Heavy rain (' + info.rainMm + ' mm+ in 48 h) counts as a watering.' +
+      'Heavy rain (' + info.rainMm + ' mm+ in 72 h) counts as a watering.' +
       (info.rain ? ' Last: ' + info.rain.when + '.' :
         (info.rainDays ? ' None in the last ' + info.rainDays + ' days.' : ''))) +
       '<br>Updated ' + info.updated + '</div></div>';
